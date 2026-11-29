@@ -1,6 +1,5 @@
 {
   "queue": [
-    "wifi-vs-data",
     "incognito-myth",
     "app-permissions",
     "cloud-backup",
@@ -22,7 +21,8 @@
     "tech-real-problem",
     "system-30-sec",
     "ai-tool-limit",
-    "password-manager-truth"
+    "password-manager-truth",
+    "wifi-vs-data"
   ],
-  "lastRun": "password-manager-truth"
+  "lastRun": "wifi-vs-data"
 }
